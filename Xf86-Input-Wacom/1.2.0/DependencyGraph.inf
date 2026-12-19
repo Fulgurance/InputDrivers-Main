@@ -1,13 +1,13 @@
 FORMATVERSION
     1
 INFORMATIONCHECKSUM
-    91e665bd5de2accb8679a0f2c27f67dec8384aab3894ac5afd00a011a39b4e4a8d826ce62c07eb4173487ce577deb1a45d1e73c9ae3bfbe44a452a17341a15e4
+    54b1283a0e72ff0ea5604643cb45e7964641beca29fbd70a3af8d26504badbb42b42b84f6c2553d9c366741639e78d4588dc20bce34d9b2f5495c7be53046425
 INDEX
     id: 0
     port: InputDrivers-Main
     name: Xf86-Input-Wacom
     version: 1.2.0
-    checksum: 91e665bd5de2accb8679a0f2c27f67dec8384aab3894ac5afd00a011a39b4e4a8d826ce62c07eb4173487ce577deb1a45d1e73c9ae3bfbe44a452a17341a15e4
+    checksum: 54b1283a0e72ff0ea5604643cb45e7964641beca29fbd70a3af8d26504badbb42b42b84f6c2553d9c366741639e78d4588dc20bce34d9b2f5495c7be53046425
     branches:
         option: ""
         offset: 0

@@ -13,9 +13,5 @@ WEBSITE
 DEPENDENCIES
         @InputDriverLibraries-Main:Libinput>=1.18.1
         @Components-Main:GraphicalServer>=0.2.0(Xorg-Server)
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
 ALLOWCODEPENDENCIES
     @Components-Main:GraphicalServer

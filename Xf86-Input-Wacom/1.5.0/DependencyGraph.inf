@@ -1,19 +1,4 @@
 FORMATVERSION
-    1
-INFORMATIONCHECKSUM
-    c7d2417ca60a8fd2be90e121c92757fa0e949ea95fcb6e62e795ad3edf4897c30324f641dee829e7d653c6ad5273ff78c0fa3f8ff4e7f857aeb8fba76eb105e0
-INDEX
-    id: 0
-    port: InputDrivers-Main
-    name: Xf86-Input-Wacom
-    version: 1.5.0
-    checksum: c7d2417ca60a8fd2be90e121c92757fa0e949ea95fcb6e62e795ad3edf4897c30324f641dee829e7d653c6ad5273ff78c0fa3f8ff4e7f857aeb8fba76eb105e0
-    branches:
-        option: ""
-        offset: 0
-        length: 105
+    2
 BRANCHES
-    software: @SystemBase-Main:GraphicalServer
-    requirement: >=0.2.0
-    versions: ""
-    candidates:
+@SystemBase-Main:GraphicalServer	>=0.2.0	""		507b1e591385db02951dc587004a1e320927f776bdf85a917ddb38b1da4301fcfc5749d1925976d2bf4b2a81972708ab1af571219d938798bfd45cced6437076

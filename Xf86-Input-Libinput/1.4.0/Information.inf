@@ -12,6 +12,6 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/driver/xf86-input-libinput
 DEPENDENCIES
     @InputDriverLibraries-Main:Libinput>=1.18.1
-    @SystemBase-Main:GraphicalServer>=0.2.0(Xorg-Server)
+    @Components-Main:GraphicalServer>=0.2.0(Xorg-Server)
 ALLOWCODEPENDENCIES
-    @SystemBase-Main:GraphicalServer
+    @Components-Main:GraphicalServer

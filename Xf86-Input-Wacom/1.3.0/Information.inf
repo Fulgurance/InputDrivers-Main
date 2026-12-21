@@ -1,5 +1,3 @@
-PORT
-    InputDrivers-Main
 NAME
     Xf86-Input-Wacom
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    X.Org driver for Wacom devices
+    Enables pen, pressure and tablet input from supported Wacom devices on X11.
 WEBSITE
     https://github.com/linuxwacom/input-wacom
 DEPENDENCIES

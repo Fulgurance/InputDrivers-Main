@@ -12,3 +12,6 @@ DEPENDENCIES
     @InputDriverLibraries-Main:Libevdev>=1.11.0
     @InputDriverLibraries-Main:Mtdev>=1.1.6
     @SystemBase-Main:GraphicalServer>=0.2.0
+KERNELDEPENDENCIES
+    CONFIG_INPUT
+    CONFIG_INPUT_EVDEV

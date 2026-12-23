@@ -13,3 +13,13 @@ DEPENDENCIES
     @XorgBase-Main:Xorg-Server>=0.0.0
 ALLOWCODEPENDENCIES
     @XorgBase-Main:Xorg-Server
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure

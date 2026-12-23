@@ -18,3 +18,13 @@ KERNELDEPENDENCIES
     CONFIG_USB
     CONFIG_USB_SUPPORT
     CONFIG_USB_HID
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --with-systemd-unit-dir=no
+    phases: Configure

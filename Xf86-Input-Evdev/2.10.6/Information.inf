@@ -15,3 +15,13 @@ DEPENDENCIES
 KERNELDEPENDENCIES
     CONFIG_INPUT
     CONFIG_INPUT_EVDEV
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static
+    phases: Configure

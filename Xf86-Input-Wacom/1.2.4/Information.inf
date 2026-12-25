@@ -1,15 +1,21 @@
 NAME
     Xf86-Input-Wacom
 VERSION
-    1.5.0
+    1.2.4
 ARCHITECTURES
     x86_64
 DESCRIPTION
     Enables pen, pressure and tablet input from supported Wacom devices on X11.
 WEBSITE
-    https://github.com/linuxwacom/input-wacom
+    https://github.com/linuxwacom/xf86-input-wacom
 DEPENDENCIES
-    @SystemBase-Main:GraphicalServer>=0.2.0
+    @XorgBase-Main:Xorg-Server>=1.13.0
+    @XorgBase-Main:Xorgproto>=2023.2
+    @FileSystems-Main:Eudev>=3.2.14
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXi>=1.8.1
+    @XorgBase-Main:LibXrandr>=1.5.3
+    @XorgBase-Main:LibXinerama>=1.1.5
 KERNELDEPENDENCIES
     CONFIG_INPUT
     CONFIG_HID

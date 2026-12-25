@@ -10,7 +10,10 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/driver/xf86-input-synaptics
 DEPENDENCIES
     @InputDriverLibraries-Main:Libevdev>=1.13.1
-    @SystemBase-Main:GraphicalServer>=0.2.0
+    @XorgBase-Main:Xorg-Server>=1.12
+    @XorgBase-Main:Xorgproto>=2023.2
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXi>=1.8.1
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script

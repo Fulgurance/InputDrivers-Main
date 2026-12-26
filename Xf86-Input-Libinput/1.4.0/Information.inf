@@ -10,7 +10,7 @@ WEBSITE
     https://gitlab.freedesktop.org/xorg/driver/xf86-input-libinput
 DEPENDENCIES
     @InputDriverLibraries-Main:Libinput>=1.18.1
-    @XorgBase-Main:Xorg-Server>=0.0.0
+    @XorgBase-Main:Xorg-Server
 ALLOWCODEPENDENCIES
     @XorgBase-Main:Xorg-Server
 ALLOWEDLOCALTOOLS

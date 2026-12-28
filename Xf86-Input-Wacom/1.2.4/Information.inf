@@ -16,6 +16,19 @@ DEPENDENCIES
     @XorgBase-Main:LibXi>=1.8.1
     @XorgBase-Main:LibXrandr>=1.5.3
     @XorgBase-Main:LibXinerama>=1.1.5
+BUILDDEPENDENCIES
+    @XorgBase-Main:Xorg-Server>=1.13.0
+    @XorgBase-Main:Xorgproto>=2023.2
+    @FileSystems-Main:Eudev>=3.2.14
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXi>=1.8.1
+    @XorgBase-Main:LibXrandr>=1.5.3
+    @XorgBase-Main:LibXinerama>=1.1.5
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_INPUT
     CONFIG_HID
